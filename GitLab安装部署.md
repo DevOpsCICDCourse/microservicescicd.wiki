@@ -1,9 +1,6 @@
 ## DevOps-版本控制系统-GitLab部署
 
 
-
-![图片](https://mmbiz.qpic.cn/mmbiz_png/U1oibTqyKuTMhjYuibWwu9S6542UNtP451lg3OCgIuic4gfCmgic8h0HqulXyVVPNcyHzEZw1OEniaiblc8Be4du6sFw/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
-
 ## 使用RPM包部署 
 
 这里使用的系统是CentOS8， 清华源：mirrors.tuna.tsinghua.edu.cn/gitlab-ce/
@@ -104,13 +101,7 @@ vi /etc/hosts
 
 浏览器访问`http://gitlab.devops.com/`, 设置用户密码。默认用户`root`。这里设置的密码是`devops1234`。
 
-![img](data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQImWNgYGBgAAAABQABh6FO1AAAAABJRU5ErkJggg==)
-
-
-
 能够正常进入首页即可，安装完成。
-
-![图片](https://mmbiz.qpic.cn/mmbiz_png/U1oibTqyKuTMhjYuibWwu9S6542UNtP451IicRf9wINicILI0zJAhszyVgXa3TD4BPP7tym6t5O2Ggc3C3X4HrwpqA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
 
 ------
 
